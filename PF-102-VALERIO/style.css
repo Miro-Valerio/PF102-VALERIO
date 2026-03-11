@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, rgb(118, 0, 197), black);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.timer-container {
+    text-align: center;
+    background-color: rgba(0,0,0,0.5);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px violet;
+}
+
+#showTime {
+    font-size: 60px;
+    margin: 20px 0;
+    font-weight: bold;
+    color: violet;
+}
+
+#message {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #ff4d4d;
+}
+
+button {
+    background-color: violet;
+    border: none;
+    color: black;
+    font-size: 18px;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: black;
+    color: violet;
+    border: 2px solid violet;
+}
